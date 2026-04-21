@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Blog — Therapeutic Vaping Insights for Australian Pharmacies | Advanced Pharmacy Supply</title>
+<meta name="description" content="Expert articles on therapeutic vaping regulations, pharmacy guidance, smoking cessation, TGA compliance and nicotine reduction for Australian pharmacists.">
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#07162b;--navy2:#0d2044;--teal:#0b7c6c;--teal2:#0ea08d;--teal-light:#e4f5f2;
+  --gold:#c4861a;--gold-light:#fdf3e0;--white:#fff;
+  --g50:#f7f9fb;--g100:#eef1f6;--g200:#dde3ec;--g400:#94a3b8;--g600:#475569;--g900:#0f172a;
+  --font-h:'DM Serif Display',serif;--font-b:'DM Sans',sans-serif;
+}
+body{font-family:var(--font-b);background:var(--white);color:var(--g900);line-height:1.6}
+nav{background:var(--navy);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:66px;position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(255,255,255,.07)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-sq{width:38px;height:38px;background:var(--teal);border-radius:9px;display:grid;place-items:center;font-family:var(--font-h);font-weight:800;color:#fff;font-size:18px}
+.logo-text{color:#fff;font-family:var(--font-h);font-size:15px}
+.logo-sub{color:rgba(255,255,255,.45);font-size:11px;display:block;font-family:var(--font-b)}
+.nav-links{display:flex;gap:1.5rem;align-items:center}
+.nav-links a{color:rgba(255,255,255,.7);text-decoration:none;font-size:14px;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-btn{background:var(--teal)!important;color:#fff!important;padding:9px 18px;border-radius:7px;font-weight:600!important}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem}
+footer{background:var(--navy);padding:3rem 2rem 1.5rem;color:rgba(255,255,255,.45);font-size:13px}
+.foot-inner{max-width:1100px;margin:0 auto}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.foot-brand{color:#fff;font-family:var(--font-h);font-size:15px;margin-bottom:.5rem}
+.foot-abn{font-size:11px;color:rgba(255,255,255,.3);margin-top:.5rem}
+.foot-col h4{color:rgba(255,255,255,.65);font-weight:600;margin-bottom:.75rem;font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+.foot-col a{display:block;color:rgba(255,255,255,.4);text-decoration:none;margin-bottom:.4rem;font-size:13px;transition:color .2s}
+.foot-col a:hover{color:rgba(255,255,255,.8)}
+.foot-hr{border:none;border-top:1px solid rgba(255,255,255,.08);margin:1.5rem 0}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:12px}
+@media(max-width:768px){.nav-links{display:none}.foot-grid{grid-template-columns:1fr 1fr}}
+
+
+/* HERO */
+.blog-hero{background:var(--navy);padding:70px 2rem 60px;position:relative;overflow:hidden}
+.blog-hero::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:rgba(11,124,108,.1);top:-150px;right:-80px;pointer-events:none}
+.blog-hero::after{content:'';position:absolute;width:250px;height:250px;border-radius:50%;background:rgba(196,134,26,.07);bottom:-60px;left:80px;pointer-events:none}
+.blog-hero-inner{max-width:1100px;margin:0 auto;text-align:center}
+.blog-hero h1{font-family:var(--font-h);font-size:clamp(2.2rem,4vw,3.2rem);color:#fff;margin-bottom:.75rem;line-height:1.15}
+.blog-hero p{color:rgba(255,255,255,.65);font-size:1rem;max-width:560px;margin:0 auto 2rem}
+.topic-pills{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.topic-pill{padding:7px 16px;border-radius:20px;font-size:13px;font-weight:500;cursor:pointer;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:rgba(255,255,255,.75);transition:all .2s}
+.topic-pill:hover,.topic-pill.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+/* FEATURED */
+.featured-section{padding:60px 2rem 0}
+.featured-inner{max-width:1100px;margin:0 auto}
+.featured-card{display:grid;grid-template-columns:1.1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--g200);background:var(--white);transition:box-shadow .2s}
+.featured-card:hover{box-shadow:0 12px 40px rgba(0,0,0,.1)}
+.featured-img{position:relative;overflow:hidden;min-height:340px}
+.featured-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.featured-card:hover .featured-img img{transform:scale(1.03)}
+.featured-label{position:absolute;top:1rem;left:1rem;background:var(--navy);color:#fff;font-size:11px;font-weight:700;padding:5px 12px;border-radius:20px;letter-spacing:.5px}
+.featured-body{padding:2.5rem;display:flex;flex-direction:column;justify-content:center}
+.featured-meta{display:flex;align-items:center;gap:10px;margin-bottom:1rem;flex-wrap:wrap}
+.featured-date{font-size:12px;color:var(--g400)}
+.featured-body h2{font-family:var(--font-h);font-size:clamp(1.4rem,2.5vw,1.9rem);color:var(--navy);line-height:1.2;margin-bottom:1rem}
+.featured-body p{font-size:14.5px;color:var(--g600);line-height:1.75;margin-bottom:1.5rem}
+.read-more{display:inline-flex;align-items:center;gap:6px;color:var(--teal);font-weight:600;font-size:14px;text-decoration:none;transition:gap .2s}
+.read-more:hover{gap:10px}
+.read-more svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.5}
+
+/* POST GRID */
+.posts-section{padding:50px 2rem 80px}
+.posts-inner{max-width:1100px;margin:0 auto}
+.posts-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:.5rem}
+.posts-header h2{font-family:var(--font-h);font-size:1.4rem;color:var(--navy)}
+.posts-header span{font-size:13px;color:var(--g400)}
+.posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem}
+.post-card{border:1px solid var(--g200);border-radius:14px;overflow:hidden;background:var(--white);transition:box-shadow .2s,transform .2s;display:flex;flex-direction:column}
+.post-card:hover{box-shadow:0 8px 28px rgba(0,0,0,.09);transform:translateY(-3px)}
+.post-thumb{position:relative;overflow:hidden;height:200px;background:var(--g100)}
+.post-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.post-card:hover .post-thumb img{transform:scale(1.04)}
+.post-body{padding:1.25rem 1.4rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.post-meta{display:flex;align-items:center;gap:8px;margin-bottom:.75rem;flex-wrap:wrap}
+.post-date{font-size:12px;color:var(--g400)}
+.post-body h3{font-family:var(--font-h);font-size:1.1rem;color:var(--navy);line-height:1.3;margin-bottom:.6rem}
+.post-body p{font-size:13.5px;color:var(--g600);line-height:1.65;flex:1;margin-bottom:1rem}
+.post-link{font-size:13px;font-weight:600;color:var(--teal);text-decoration:none;display:inline-flex;align-items:center;gap:5px;margin-top:auto}
+.post-link svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.5}
+
+/* SIDEBAR NEWSLETTER */
+.blog-layout{display:grid;grid-template-columns:1fr 280px;gap:2.5rem;max-width:1100px;margin:0 auto}
+.sidebar{display:flex;flex-direction:column;gap:1.5rem}
+.sidebar-card{background:var(--white);border:1px solid var(--g200);border-radius:14px;padding:1.5rem}
+.sidebar-card h4{font-family:var(--font-h);font-size:1rem;color:var(--navy);margin-bottom:.75rem}
+.sidebar-card p{font-size:13px;color:var(--g600);line-height:1.6;margin-bottom:1rem}
+.sidebar-input{width:100%;padding:9px 12px;border:1px solid var(--g200);border-radius:7px;font-size:13px;font-family:var(--font-b);outline:none;margin-bottom:.5rem}
+.sidebar-btn{width:100%;background:var(--teal);color:#fff;border:none;padding:10px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--font-b)}
+.sidebar-divider{border:none;border-top:1px solid var(--g100);margin:.75rem 0}
+.sidebar-link{display:flex;align-items:flex-start;gap:10px;padding:.5rem 0;text-decoration:none;border-bottom:1px solid var(--g100)}
+.sidebar-link:last-child{border-bottom:none}
+.sidebar-link-thumb{width:52px;height:40px;border-radius:6px;object-fit:cover;flex-shrink:0;background:var(--g100)}
+.sidebar-link-text{font-size:12.5px;color:var(--navy);line-height:1.4;font-weight:500}
+.sidebar-link-date{font-size:11px;color:var(--g400);margin-top:3px}
+.cat-list{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.cat-list li a{font-size:13px;color:var(--g600);text-decoration:none;display:flex;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid var(--g100);transition:color .2s}
+.cat-list li a:hover{color:var(--teal)}
+.cat-list li a span{color:var(--g400);font-size:12px}
+
+/* CTA STRIP */
+.blog-cta{background:var(--teal);padding:60px 2rem;text-align:center}
+.blog-cta h2{font-family:var(--font-h);font-size:clamp(1.6rem,3vw,2.2rem);color:#fff;margin-bottom:.6rem}
+.blog-cta p{color:rgba(255,255,255,.75);font-size:1rem;max-width:480px;margin:0 auto 1.75rem}
+.btn-white{background:#fff;color:var(--teal);padding:12px 28px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;display:inline-block;transition:all .2s}
+.btn-white:hover{background:var(--teal-light)}
+.btn-outline-w{background:transparent;color:#fff;padding:12px 24px;border-radius:8px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid rgba(255,255,255,.4);display:inline-block;margin-left:12px;transition:all .2s}
+
+@media(max-width:900px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-img{min-height:240px}
+  .blog-layout{grid-template-columns:1fr}
+  .sidebar{display:none}
+}
+@media(max-width:600px){.posts-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="https://advancedpharmacysupply.com.au/">
+    <div class="logo-sq">A</div>
+    <div>
+      <span class="logo-text">Advanced Pharmacy Supply</span>
+      <span class="logo-sub">Therapeutic Vaping Wholesale &middot; Australia</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="https://advancedpharmacysupply.com.au/">Home</a>
+    <a href="https://advancedpharmacysupply.com.au/products/">Our Products</a>
+    <a href="https://advancedpharmacysupply.com.au/learning-hub/">Support Materials</a>
+    <a href="https://advancedpharmacysupply.com.au/blog">Blog</a>
+    <a href="https://advancedpharmacysupply.com.au/contact/">Contact</a>
+    <a href="https://advancedpharmacysupply.com.au/wholesale-log-in-page/">Log In</a>
+    <a href="https://advancedpharmacysupply.com.au/wholesale-registration-page/" class="nav-btn">Register Pharmacy</a>
+  </div>
+</nav>
+
+<div class="blog-hero">
+  <div class="blog-hero-inner">
+    <div class="eyebrow" style="color:#3dffd0">Knowledge &amp; Insights</div>
+    <h1>The APS Pharmacy Blog</h1>
+    <p>Expert guidance on therapeutic vaping regulations, smoking cessation, TGA compliance and pharmacy practice — for Australian pharmacists.</p>
+    <div class="topic-pills">
+      <button class="topic-pill active">All Articles</button>
+      <button class="topic-pill">Regulation</button>
+      <button class="topic-pill">Pharmacy Guide</button>
+      <button class="topic-pill">Clinical Guide</button>
+      <button class="topic-pill">Patient Care</button>
+      <button class="topic-pill">Partnership</button>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED POST -->
+<section class="featured-section">
+  <div class="featured-inner">
+    <div class="eyebrow" style="margin-bottom:1rem">Featured Article</div>
+    <a href="https://advancedpharmacysupply.com.au/australias-trusted-partner-in-therapeutic-vaping-solutions/" class="featured-card" style="text-decoration:none;color:inherit">
+      <div class="featured-img">
+        <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/11/APS-blog-picture-3-768x434.png" alt="Australia's Trusted Partner in Therapeutic Vaping Solutions" loading="eager">
+        <div class="featured-label">&#11088; Featured</div>
+      </div>
+      <div class="featured-body">
+        <div class="featured-meta">
+          <span style="display:inline-block;background:#f0eeff;color:#5b21b6;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Partnership</span>
+          <span class="featured-date">3 November 2025</span>
+        </div>
+        <h2>Australia's Trusted Partner in Therapeutic Vaping Solutions</h2>
+        <p>APS proudly announces its strategic partnership with SMOK, a global manufacturer. Through this collaboration, APS and SMOK have designed and developed the OZ POD and OZ MOD vaping devices specifically to address Australian regulatory requirements and pharmacy needs.</p>
+        <span class="read-more">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ALL POSTS + SIDEBAR -->
+<section class="posts-section">
+  <div class="blog-layout">
+    <div>
+      <div class="posts-header">
+        <h2>All Articles</h2>
+        <span>9 articles</span>
+      </div>
+      <div class="posts-grid">
+        
+        <a href="https://advancedpharmacysupply.com.au/how-pharmacies-can-start-ordering-from-advanced-pharmacy-supply-a-step-by-step-guide/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/03/image-4-768x576.jpg" alt="How Pharmacies Can Start Ordering from Advanced Pharmacy Supply: A Step-by-Step Guide" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#e4f5f2;color:#0b7c6c;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Pharmacy Guide</span>
+              <span class="post-date">22 March 2025</span>
+            </div>
+            <h3>How Pharmacies Can Start Ordering from Advanced Pharmacy Supply: A Step-by-Step Guide</h3>
+            <p>As the demand for therapeutic vaping products and medical cannabis devices continues to grow, pharmacies play a vital role in providing patients with safe, TGA-notified options. Here's how to get started with APS.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/upcoming-therapeutic-vaping-regulation-changes-be-prepared/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/03/APS-blog-picture-1-768x434.png" alt="Upcoming Therapeutic Vaping Regulation Changes &ndash; Be Prepared!" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#fdf3e0;color:#c4861a;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Regulation</span>
+              <span class="post-date">21 March 2025</span>
+            </div>
+            <h3>Upcoming Therapeutic Vaping Regulation Changes &ndash; Be Prepared!</h3>
+            <p>The vaping industry in Australia is undergoing significant changes, with new regulations set to take effect in March and July 2025. These changes will impact how pharmacies source, stock and supply therapeutic vaping products.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/navigating-vaping-regulations-in-australia-a-guide-for-pharmacies/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/02/Navigating-Vaping-Regulations-in-Australia-768x434.png" alt="Navigating Vaping Regulations in Australia: A Guide for Pharmacies" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#fdf3e0;color:#c4861a;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Regulation</span>
+              <span class="post-date">24 February 2025</span>
+            </div>
+            <h3>Navigating Vaping Regulations in Australia: A Guide for Pharmacies</h3>
+            <p>Understanding the regulatory landscape for vaping products in Australia is crucial for pharmacies looking to provide safe and compliant options to their patients. A comprehensive guide to TGA compliance.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/choosing-the-best-smoking-cessation-tools-for-patients-a-comprehensive-guide/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/02/image-3-768x576.jpg" alt="Choosing the Best Smoking Cessation Tools for Patients: A Comprehensive Guide" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#e8edf5;color:#07162b;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Clinical Guide</span>
+              <span class="post-date">24 February 2025</span>
+            </div>
+            <h3>Choosing the Best Smoking Cessation Tools for Patients: A Comprehensive Guide</h3>
+            <p>A practical guide for pharmacists on choosing the most appropriate smoking cessation tools for individual patients, including when therapeutic vaping devices may be appropriate as a second-line treatment.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/vaping-as-a-harm-reduction-tool-a-safer-alternative-for-smokers/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/02/APS-blog-picture-768x434.png" alt="Vaping as a Harm Reduction Tool: A Safer Alternative for Smokers" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#e8edf5;color:#07162b;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Clinical Guide</span>
+              <span class="post-date">3 February 2025</span>
+            </div>
+            <h3>Vaping as a Harm Reduction Tool: A Safer Alternative for Smokers</h3>
+            <p>Exploring the evidence on therapeutic vaping as a harm reduction strategy for patients who have been unable to quit smoking with first-line therapies. What pharmacists need to know.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/the-benefits-of-smoking-cessation-a-path-to-better-health/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/01/Smoking-Cessation.-You-768x434.png" alt="The Benefits of Smoking Cessation: A Path to Better Health" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#e4f5f2;color:#0b7c6c;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Patient Care</span>
+              <span class="post-date">30 January 2025</span>
+            </div>
+            <h3>The Benefits of Smoking Cessation: A Path to Better Health</h3>
+            <p>The health benefits of smoking cessation are well-documented and begin almost immediately after quitting. A guide to help pharmacists counsel patients on the short and long-term benefits of stopping smoking.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/understanding-the-nicotine-reduction-journey/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/01/YOUR-Nicotine-Reduction-Journey-1.png" alt="Understanding the Nicotine Reduction Journey" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#e4f5f2;color:#0b7c6c;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Patient Care</span>
+              <span class="post-date">23 January 2025</span>
+            </div>
+            <h3>Understanding the Nicotine Reduction Journey</h3>
+            <p>Embarking on the journey to reduce nicotine dependence is a significant step towards a healthier lifestyle. At Advanced Pharmacy Supply, we are committed to supporting pharmacists who guide patients through this journey.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/how-pharmacists-can-help-patients-quit/" class="post-card" style="text-decoration:none;color:inherit">
+          <div class="post-thumb">
+            <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/03/APS-blog-picture-1-768x434.png" alt="How Pharmacists Can Help Patients Quit" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="post-meta">
+              <span style="display:inline-block;background:#e4f5f2;color:#0b7c6c;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:.3px">Pharmacy Guide</span>
+              <span class="post-date">8 December 2024</span>
+            </div>
+            <h3>How Pharmacists Can Help Patients Quit</h3>
+            <p>Pharmacists play an important role in providing patients with smoking and vaping cessation support, which may include supplying unapproved therapeutic vaping goods. A practical guide to the pharmacist's role.</p>
+            <span class="post-link">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-card" style="background:var(--navy);border-color:transparent">
+        <h4 style="color:#fff">Stay Updated</h4>
+        <p style="color:rgba(255,255,255,.6)">Get the latest TGA regulation updates and pharmacy guidance delivered to your inbox.</p>
+        <input class="sidebar-input" type="email" placeholder="your@pharmacy.com.au" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff">
+        <button class="sidebar-btn" style="background:var(--teal2)">Subscribe</button>
+      </div>
+
+      <div class="sidebar-card">
+        <h4>Recent Articles</h4>
+        
+        <a href="https://advancedpharmacysupply.com.au/australias-trusted-partner-in-therapeutic-vaping-solutions/" class="sidebar-link">
+          <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/11/APS-blog-picture-3-768x434.png" alt="" class="sidebar-link-thumb">
+          <div>
+            <div class="sidebar-link-text">Australia's Trusted Partner in Therapeutic Vaping Solutions</div>
+            <div class="sidebar-link-date">Nov 2025</div>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/how-pharmacies-can-start-ordering-from-advanced-pharmacy-supply-a-step-by-step-guide/" class="sidebar-link">
+          <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/03/image-4-768x576.jpg" alt="" class="sidebar-link-thumb">
+          <div>
+            <div class="sidebar-link-text">How Pharmacies Can Start Ordering from Advanced Pharmacy Supply: A Step-by-Step Guide</div>
+            <div class="sidebar-link-date">Mar 2025</div>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/upcoming-therapeutic-vaping-regulation-changes-be-prepared/" class="sidebar-link">
+          <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/03/APS-blog-picture-1-768x434.png" alt="" class="sidebar-link-thumb">
+          <div>
+            <div class="sidebar-link-text">Upcoming Therapeutic Vaping Regulation Changes – Be Prepared!</div>
+            <div class="sidebar-link-date">Mar 2025</div>
+          </div>
+        </a>
+        <a href="https://advancedpharmacysupply.com.au/navigating-vaping-regulations-in-australia-a-guide-for-pharmacies/" class="sidebar-link">
+          <img src="https://advancedpharmacysupply.com.au/wp-content/uploads/2025/02/Navigating-Vaping-Regulations-in-Australia-768x434.png" alt="" class="sidebar-link-thumb">
+          <div>
+            <div class="sidebar-link-text">Navigating Vaping Regulations in Australia: A Guide for Pharmacies</div>
+            <div class="sidebar-link-date">Feb 2025</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="sidebar-card">
+        <h4>Topics</h4>
+        <ul class="cat-list">
+          <li><a href="#">Regulation <span>3</span></a></li>
+          <li><a href="#">Pharmacy Guide <span>2</span></a></li>
+          <li><a href="#">Clinical Guide <span>2</span></a></li>
+          <li><a href="#">Patient Care <span>2</span></a></li>
+          <li><a href="#">Partnership <span>1</span></a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-card" style="background:var(--teal-light);border-color:rgba(11,124,108,.2)">
+        <h4 style="color:var(--teal)">Are you a pharmacist?</h4>
+        <p>Register your pharmacy for wholesale access to our full TGA-notified range.</p>
+        <a href="https://advancedpharmacysupply.com.au/wholesale-registration-page/" style="display:block;background:var(--teal);color:#fff;padding:10px;border-radius:7px;font-size:13px;font-weight:600;text-decoration:none;text-align:center">Register Your Pharmacy</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="blog-cta">
+  <h2>Ready to Stock Therapeutic Vaping Products?</h2>
+  <p>Register your pharmacy and get wholesale access to our full TGA-notified range within 24 hours.</p>
+  <a href="https://advancedpharmacysupply.com.au/wholesale-registration-page/" class="btn-white">Register Your Pharmacy</a>
+  <a href="https://advancedpharmacysupply.com.au/contact/" class="btn-outline-w">Contact Us</a>
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Advanced Pharmacy Supply</div>
+        <div>KX Global Pty Ltd T/as Advanced Pharmacy Supply</div>
+        <div class="foot-abn">ABN: 50 629 314 996 &middot; TGA Therapeutic Vaping Product Legal Australia Sponsor</div>
+        <div style="margin-top:1rem;font-size:13px">
+          &#128222; <a href="tel:0426188599" style="color:rgba(255,255,255,.55);text-decoration:none">0426 188 599</a><br>
+          &#9993; <a href="mailto:info@advancedpharmacysupply.com.au" style="color:rgba(255,255,255,.55);text-decoration:none">info@advancedpharmacysupply.com.au</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Pharmacy</h4>
+        <a href="https://advancedpharmacysupply.com.au/wholesale-registration-page/">Register</a>
+        <a href="https://advancedpharmacysupply.com.au/wholesale-log-in-page/">Log In</a>
+        <a href="https://advancedpharmacysupply.com.au/products/">Our Products</a>
+        <a href="https://advancedpharmacysupply.com.au/learning-hub/">Learning Hub</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://advancedpharmacysupply.com.au/about-us/">About Us</a>
+        <a href="https://advancedpharmacysupply.com.au/blog">Blog</a>
+        <a href="https://advancedpharmacysupply.com.au/contact/">Contact</a>
+        <a href="https://advancedpharmacysupply.com.au/shipping/">Shipping</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="https://advancedpharmacysupply.com.au/terms-and-conditions/">Terms &amp; Conditions</a>
+        <a href="https://advancedpharmacysupply.com.au/privacy-policy/">Privacy Policy</a>
+        <a href="https://www.tga.gov.au/products/unapproved-therapeutic-goods/vaping-hub/notified-vape-list-goods-smoking-cessation-or-nicotine-dependence">TGA Notified Vape List</a>
+      </div>
+    </div>
+    <hr class="foot-hr">
+    <div class="foot-bottom">
+      <span>&copy; 2024&ndash;2026 KX Global Pty Ltd T/as Advanced Pharmacy Supply. All rights reserved.</span>
+      <span>For registered Australian pharmacists and pharmacy distributors only.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
